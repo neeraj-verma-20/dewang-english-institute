@@ -1,0 +1,1 @@
+ALTER TABLE public.courses ADD COLUMN IF NOT EXISTS mrp_inr integer NOT NULL DEFAULT 1000;
