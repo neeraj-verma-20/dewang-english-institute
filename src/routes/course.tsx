@@ -1,4 +1,3 @@
-import teacherPhoto from "@/assets/gaurav-dewang.jpg.asset.json";
 import { createFileRoute } from "@tanstack/react-router";
 import { BookOpen, CheckCircle2, MessageCircle, Signal } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -66,7 +65,7 @@ function CoursePage() {
           </ul>
           <div className="mt-10 border-t border-border pt-6">
             <div className="flex items-center gap-4">
-              <img src={teacherPhoto.url} alt="Gaurav Dewang" className="size-16 shrink-0 rounded-full object-cover object-top" />
+              <img src="/img/sir.jpeg" alt="Gaurav Dewang" className="size-16 shrink-0 rounded-full object-cover object-top" />
               <div><p className="eyebrow">Your teacher</p><p className="font-display mt-1 text-2xl">Gaurav Dewang</p></div>
             </div>
             <p className="mt-3 text-sm text-muted-foreground">Founder of Dewang English Institute, Bhopal — teaching spoken English since 2000.</p>
