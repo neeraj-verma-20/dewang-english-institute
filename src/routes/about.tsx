@@ -1,4 +1,3 @@
-import teacherPhoto from "@/assets/gaurav-dewang.jpg.asset.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Award, BookOpen, Clock, GraduationCap, MapPin, MessageCircle, Mic, Navigation, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -68,7 +67,7 @@ function AboutPage() {
 
       <section className="container-page grid gap-10 py-16 md:grid-cols-[280px_1fr] md:py-20">
         <div className="flex flex-col items-center rounded-2xl border border-border bg-card p-8 text-center shadow-sm">
-          <img src={teacherPhoto.url} alt="Gaurav Dewang, founder of Dewang English Institute" className="aspect-[4/5] w-full max-w-56 rounded-2xl object-cover object-top shadow-sm" />
+          <img src="/img/sir.jpeg" alt="Gaurav Dewang, founder of Dewang English Institute" className="aspect-[4/5] w-full max-w-56 rounded-2xl object-cover object-top shadow-sm" />
           <h2 className="mt-5 font-display text-2xl text-primary">Gaurav Dewang</h2>
           <p className="text-sm text-muted-foreground">Founder & Lead Trainer</p>
           <div className="mt-4 flex items-center gap-2 text-sm text-foreground"><GraduationCap className="size-4 text-highlight" /> Teaching since 2000</div>

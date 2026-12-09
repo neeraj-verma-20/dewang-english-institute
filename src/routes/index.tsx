@@ -1,4 +1,3 @@
-import teacherPhoto from "@/assets/gaurav-dewang.jpg.asset.json";
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, BookOpenCheck, BriefcaseBusiness, Check, GraduationCap, Mic, MessagesSquare, PenLine, MessageCircle, MapPin, Presentation, Sparkles, Users } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -78,7 +77,7 @@ function Index() {
       <section className="bg-surface py-20">
         <div className="container-page grid gap-10 md:grid-cols-[1fr_1.4fr] md:items-center">
           <div className="card-soft aspect-square max-w-sm overflow-hidden">
-            <img src={teacherPhoto.url} alt="Gaurav Dewang, founder of Dewang English Institute" className="h-full w-full object-cover object-top" />
+            <img src="/img/sir.jpeg" alt="Gaurav Dewang, founder of Dewang English Institute" className="h-full w-full object-cover object-top" />
           </div>
           <div>
             <p className="eyebrow">Meet your teacher</p>
